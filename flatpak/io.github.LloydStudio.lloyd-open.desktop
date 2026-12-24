@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Lloyd Open
+Comment=Self-hosted text, voice, and video communication
+Exec=lloyd-open %U
+Terminal=false
+Type=Application
+Icon=io.github.LloydStudio.lloyd-open
+StartupWMClass=io.github.LloydStudio.lloyd-open
+Categories=Network;Chat;InstantMessaging;
+MimeType=x-scheme-handler/lloyd-open;
+Keywords=chat;voice;video;federation;self-hosted;
